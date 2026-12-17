@@ -11,7 +11,7 @@ Build a trading bot (with Cursor, Claude Code, or by hand) that finds price diff
 
 Your private key controls the wallet. Don't share it, don't commit `.env` (it is in `.gitignore`), and don't show it on screen. The organizer never puts keys into this repo: see [`KEY_DISTRIBUTION.md`](KEY_DISTRIBUTION.md) for how wallets are generated and handed out.
 
-## Setup (do this before the workshop)
+## Setup
 
 1. **Install** [git](https://git-scm.com/downloads) and [uv](https://docs.astral.sh/uv/getting-started/installation/) (Python package manager; it installs Python for you):
    - macOS / Linux: `curl -LsSf https://astral.sh/uv/install.sh | sh`
