@@ -2,7 +2,7 @@
 
 Build a trading bot (with Cursor, Claude Code, or by hand) that finds price differences between DEX pools and closes them faster than the other participants. We trade **fun tokens with real gas** on **Base Mainnet**, on the real Uniswap V2, Aerodrome and Uniswap V3 contracts. A noise trader on the organizer's laptop keeps pushing prices around at random, and every push is an opportunity.
 
-**Prizes:** 1st place: 10 USDC, 2nd place: 5 USDC. This is the only real money in the game.
+
 
 ## What you get
 
