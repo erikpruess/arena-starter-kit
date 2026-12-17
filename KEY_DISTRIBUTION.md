@@ -13,6 +13,10 @@ BOT_ADDRESS=0x...
 BOT_PRIVATE_KEY=0x...
 ARENA_REGISTRY=0x...
 CHAIN_ID=8453
+
+# Filled in by the participant with their own free Alchemy key:
+ALCHEMY_WSS_URL=wss://base-mainnet.g.alchemy.com/v2/YOUR_KEY
+ALCHEMY_HTTP_URL=
 ```
 
 `BOT_PRIVATE_KEY` is the only secret. It is valid only for this workshop wallet and must never appear in this repo, in chat messages, screenshots or screen shares.

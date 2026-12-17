@@ -6,7 +6,7 @@ Build a trading bot (with Cursor, Claude Code, or by hand) that finds price diff
 
 ## What you get
 
-- A personal **`.env`** file from the organizer, delivered privately: your bot wallet (address + private key), already registered in the arena and funded with **1,000 aUSDC** and **0.0004 ETH** for gas (= 120 aUSDC of gas budget).
+- A personal env file (**`bot-NN.env`**) from the organizer, delivered privately: your bot wallet (address + private key), already registered in the arena and funded with **1,000 aUSDC** and **0.0004 ETH** for gas (= 120 aUSDC of gas budget). Save it as **`.env`** in this repo.
 - This public repo: a setup check, a deliberately slow starter bot, a helper library, a base contract for your own on-chain bot, and `AGENTS.md`, the full context for your AI assistant. It contains **no private keys and no participant data**.
 
 Your private key controls the wallet. Don't share it, don't commit `.env` (it is in `.gitignore`), and don't show it on screen. The organizer never puts keys into this repo: see [`KEY_DISTRIBUTION.md`](KEY_DISTRIBUTION.md) for how wallets are generated and handed out.
@@ -17,7 +17,7 @@ Your private key controls the wallet. Don't share it, don't commit `.env` (it is
    - macOS / Linux: `curl -LsSf https://astral.sh/uv/install.sh | sh`
    - Windows: `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`
 2. **Get a free Alchemy key** (email or GitHub login, no credit card): on [alchemy.com](https://www.alchemy.com/) create an app for **Base Mainnet** and copy its **WebSocket URL** (`wss://base-mainnet.g.alchemy.com/v2/...`). Everyone needs their own key: the free tier allows ~11 calls per second, and a buggy loop should only slow down you.
-3. **Clone this repo** and save the `.env` file you received privately from the organizer in the repo folder (the file name must be exactly `.env`). Paste your WebSocket URL into `ALCHEMY_WSS_URL`.
+3. **Clone this repo** and save the `bot-NN.env` file you received privately from the organizer in the repo folder as **`.env`** (exact name `.env`, not `bot-NN.env`). Paste your WebSocket URL into `ALCHEMY_WSS_URL`.
 4. **Run the setup check:**
    ```bash
    uv run check_setup.py
