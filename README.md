@@ -59,6 +59,20 @@ The organizer unlocks the pools live:
 
 The noise trader picks the pool, direction, size and timing at random. Between rounds the arena may be paused: then every swap reverts.
 
+## Pools
+
+| # | Pool | DEX | Address |
+| :--- | :--- | :--- | :--- |
+| 1 | aUSDC/aWETH | Uniswap V2 | `0x38AC1DB56f3329DAba6Cf4143f9B229a3d60AE2E` |
+| 2 | aUSDC/aWETH | Aerodrome | `0xA7d5E1CD52C65E847c5D62dcB1C55828555EFf34` |
+| 3 | aUSDC/aDEGEN | Uniswap V2 | `0xaC7E9bfb7b76Ed9509b925C836E3958C5a8089D2` |
+| 4 | aWETH/aDEGEN | Aerodrome | `0x12Df94466143841574aA31F4412477Be75d055C9` |
+| 5 | aUSDC/aWBTC | Uniswap V2 | `0x1843BdB3Bb382a809C512BD0e2F3dF16fBcbd97F` |
+| 6 | aWETH/aWBTC | Aerodrome | `0x51Dd80b9770098f46C972dC98938faC5a5D70D5a` |
+| 7 | aUSDC/aWETH 0.05 % | Uniswap V3 | `0x68B51aDd2c3ad918121cc930e567b931873D9412` |
+
+`arena-config.json` is the source of truth (includes tokens, factories, routers and ABIs); `git pull` before round 1 in case it changed.
+
 ## Scoring
 
 ```
