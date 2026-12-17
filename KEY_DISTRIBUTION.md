@@ -28,11 +28,11 @@ If you did not receive a file, or your key was exposed, contact the organizer. D
 
 ## Organizer workflow
 
-Wallet generation and funding live in the **private organizer tooling**, not in this repository.
+Wallet generation and funding live in the **separate organizer workspace**, not in this repository. Never commit the organizer `.env`, `wallets/`, or `participants.json` anywhere.
 
 ### 1. Generate and fund wallets
 
-In the organizer repo (with `.env` containing the admin key and the deployed `deployments/base-mainnet.json`):
+In the organizer workspace (with `.env` containing the admin key and the deployed `deployments/base-mainnet.json`):
 
 ```bash
 cd organizer
